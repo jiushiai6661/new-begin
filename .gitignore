@@ -1,0 +1,21 @@
+# Visual Studio 缓存与用户配置
+.vs/
+*.user
+*.suo
+
+# 编译输出目录
+x64/
+Debug/
+Release/
+
+# 编译生成文件
+*.obj
+*.obj.dt.*
+*.exe
+*.ilk
+*.pdb
+*.idb
+*.log
+*.tlog
+*.recipe
+*.lastbuildstate
